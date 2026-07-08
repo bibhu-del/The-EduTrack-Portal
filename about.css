@@ -1,0 +1,224 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #4da3ff 0, #0b2f6a 40%, #050b18 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 10px;
+  color: #222;
+}
+
+/* Soft overlay pattern */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.04) 0,
+      transparent 60%
+    );
+  pointer-events: none;
+}
+
+/* ===== SECTION LAYOUT ===== */
+.about-content {
+  width: 100%;
+  animation: fadeInUp 0.7s ease-out;
+}
+
+/* ===== MAIN CARD ===== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.97);
+  padding: 40px 35px 45px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(11, 94, 215, 0.15);
+  backdrop-filter: blur(4px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Corner accent */
+.container::before {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: linear-gradient(135deg, #0b5ed7, #2dd4ff);
+  opacity: 0.12;
+  top: -40px;
+  right: -40px;
+  border-radius: 50%;
+}
+
+/* slight hover effect */
+.container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== MAIN HEADING ===== */
+h2 {
+  font-size: 30px;
+  color: #0b2f6a;
+  text-align: center;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  position: relative;
+}
+
+/* Small top badge line */
+h2::before {
+  content: "About Our College";
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #2d3250;
+  opacity: 0.8;
+}
+
+/* Decorative underline */
+h2::after {
+  content: "";
+  width: 90px;
+  height: 3px;
+  background: linear-gradient(90deg, #0b5ed7, #2dd4ff);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -8px;
+  border-radius: 20px;
+}
+
+/* ===== INTRO TEXT SPECIAL STYLE ===== */
+.container p:first-of-type {
+  margin-top: 25px;
+  padding: 14px 16px;
+  background: rgba(11, 94, 215, 0.05);
+  border-left: 4px solid #0b5ed7;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Other paragraphs */
+p {
+  font-size: 15.5px;
+  line-height: 1.8;
+  margin-top: 12px;
+  text-align: justify;
+  color: #333333;
+}
+
+/* ===== SUB-HEADINGS (Mission, Vision...) ===== */
+h3 {
+  font-size: 21px;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  color: #2d3250;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Icon-style bullet before h3 */
+h3::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: linear-gradient(135deg, #2d3250, #2dd4ff);
+}
+
+/* ===== LISTS ===== */
+ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+/* Each li as a small card */
+ul li {
+  font-size: 15.5px;
+  margin-bottom: 8px;
+  line-height: 1.7;
+  position: relative;
+  padding: 8px 10px 8px 24px;
+  border-radius: 8px;
+  background: rgba(11, 94, 215, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+/* custom bullet */
+ul li::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  background: #0bc3d7;
+  border-radius: 50%;
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* hover effect on points */
+ul li:hover {
+  transform: translateX(3px);
+  background: rgba(11, 94, 215, 0.07);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  body {
+    padding: 18px 8px;
+  }
+
+  .container {
+    padding: 25px 18px 30px;
+    border-radius: 14px;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  p,
+  ul li {
+    font-size: 14.5px;
+  }
+}

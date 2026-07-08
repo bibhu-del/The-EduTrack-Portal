@@ -1,0 +1,146 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("vitam1.png") no-repeat center center/cover;
+  background-attachment: scroll; /* Keeps the image fixed when scrolling */
+  color: white;
+}
+
+
+/* Header */
+header {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 60px;
+  margin-right: 15px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav {
+ 
+  padding: 10px 30px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end; /* Moves items to right */
+  align-items: center;
+}
+
+nav ul li {
+  margin-left:  60px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+
+/* Banner */
+.banner {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+.banner h2 {
+  font-size: 36px;
+}
+
+/* Announcements */
+.announcements {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.announcements h2 {
+  margin-bottom: 10px;
+}
+
+.announcements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.announcements li {
+  margin: 8px 0;
+}
+
+/* Quick Links */
+.quick-links {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.quick-links h2 {
+  margin-bottom: 10px;
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.quick-links li {
+  margin: 8px 0;
+}
+
+.quick-links li a {
+  text-decoration: none;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.quick-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(30, 61, 89, 0.8);
+  color: white;
+}

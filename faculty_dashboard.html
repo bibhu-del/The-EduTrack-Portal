@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faculty Dashboard - College Portal</title>
+  <link rel="stylesheet" href="faculty_dashboard.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-title">
+      <h1>EduTrack Faculty Dashboard</h1>
+      <p class="tagline">Welcome, <span id="facultyNameHeader">Faculty</span> 👋</p>
+    </div>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="dashboard-container">
+    <!-- Left: Faculty Profile -->
+    <section class="profile-card">
+      <h2>Faculty Profile</h2>
+
+      <div class="profile-row">
+        <span class="label">Name:</span>
+        <span id="facultyName">-</span>
+      </div>
+
+      <div class="profile-row">
+        <span class="label">Faculty ID:</span>
+        <span id="facultyId">-</span>
+      </div>
+
+      <div class="profile-row">
+        <span class="label">Department:</span>
+        <span id="facultyDept">-</span>
+      </div>
+
+      <div class="profile-row">
+        <span class="label">Designation:</span>
+        <span id="facultyDesignation">-</span>
+      </div>
+
+      <div class="profile-row">
+        <span class="label">Email:</span>
+        <span id="facultyEmail">-</span>
+      </div>
+
+      <div class="profile-row">
+        <span class="label">Phone:</span>
+        <span id="facultyPhone">-</span>
+      </div>
+    </section>
+
+    <!-- Right: Teaching / Class Info -->
+    <section class="academic-card">
+      <h2>Teaching Information</h2>
+
+      <div class="academic-row">
+        <span class="label">Total Subjects:</span>
+        <span id="totalSubjects">-</span>
+      </div>
+
+      <div class="academic-row">
+        <span class="label">Total Students:</span>
+        <span id="totalStudents">-</span>
+      </div>
+
+      <h3>Subjects Assigned</h3>
+      <table class="subjects-table">
+        <thead>
+          <tr>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Semester</th>
+            <th>Branch</th>
+          </tr>
+        </thead>
+        <tbody id="subjectsTableBody">
+          <!-- Filled by faculty_dashboard.js -->
+        </tbody>
+      </table>
+
+      <h3 style="margin-top: 20px;">Students (Optional)</h3>
+      <table class="students-table">
+        <thead>
+          <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Branch</th>
+            <th>Semester</th>
+          </tr>
+        </thead>
+        <tbody id="studentsTableBody">
+          <!-- Filled by faculty_dashboard.js -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Message / Alerts -->
+  <section class="message-section">
+    <p id="messageBox"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 College Portal. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="faculty_dashboard.js"></script>
+</body>
+</html>

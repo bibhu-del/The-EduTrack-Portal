@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Login - College Portal</title>
+  <link rel="stylesheet" href="student.css" />
+</head>
+<body>
+  <header>
+    <h1>Student Login</h1>
+  </header>
+
+  <section>
+    <div class="login-box">
+      <form id="loginForm" onsubmit="return false;">
+  <label for="roll">Roll Number</label>
+  <input type="text" id="roll" name="roll" placeholder="Enter Roll No" required />
+
+  <label for="password">Password</label>
+  <input type="password" id="password" name="password" placeholder="Enter Password" required />
+
+  <button type="button" onclick="login()">Login</button>
+</form>
+
+
+      <div id="result"></div>
+
+      <p class="signup-link">Don’t have an account? <a href="signup.html">Sign Up</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 College Portal. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts at end for better loading -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+<script src="student.js"></script>
+
+</body>
+</html>

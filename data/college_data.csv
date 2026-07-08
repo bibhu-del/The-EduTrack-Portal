@@ -1,0 +1,6 @@
+Type,ID,Name,Password
+student,1001,John Doe,password123
+student,1002,Jane Smith,password123
+faculty,F001,Dr. Sharma,faculty123
+faculty,F002,Dr. Verma,faculty123
+admin,A001,Admin User,admin123

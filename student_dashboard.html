@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard - College Portal</title>
+  <link rel="stylesheet" href="student_dashboard.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-title">
+      <h1>EduTrack Student Dashboard</h1>
+      <p class="tagline">Welcome, <span id="studentNameHeader">Student</span> 👋</p>
+    </div>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="dashboard-container">
+    <!-- Left: Profile Card -->
+    <section class="profile-card">
+      <h2>Student Profile</h2>
+      <div class="profile-row">
+        <span class="label">Name:</span>
+        <span id="studentName">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Roll No:</span>
+        <span id="studentRoll">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Branch:</span>
+        <span id="studentBranch">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Semester:</span>
+        <span id="studentSem">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Email:</span>
+        <span id="studentEmail">-</span>
+      </div>
+      <div class="profile-row">
+        <span class="label">Phone:</span>
+        <span id="studentPhone">-</span>
+      </div>
+    </section>
+
+    <!-- Right: Academic Info -->
+    <section class="academic-card">
+      <h2>Academic Information</h2>
+
+      <div class="academic-row">
+        <span class="label">Current CGPA:</span>
+        <span id="studentCgpa">-</span>
+      </div>
+
+      <div class="academic-row">
+        <span class="label">Attendance:</span>
+        <span id="studentAttendance">-</span>
+      </div>
+
+      <h3>Subjects</h3>
+      <table class="subjects-table">
+        <thead>
+          <tr>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Faculty</th>
+          </tr>
+        </thead>
+        <tbody id="subjectsTableBody">
+          <!-- Filled by student_dashboard.js -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Message if data not found -->
+  <section class="message-section">
+    <p id="messageBox"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 College Portal. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="student_dashboard.js"></script>
+</body>
+</html>

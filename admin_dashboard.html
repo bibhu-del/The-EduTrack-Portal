@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - College Portal</title>
+    <link rel="stylesheet" href="admin_dashboard.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-title">
+            <h1>College Portal</h1>
+            <p class="tagline">Admin Dashboard</p>
+        </div>
+        <div class="user-info">
+            <span id="adminNameHeader">Admin</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <!-- Profile Section -->
+        <div class="profile-card">
+            <h2>Admin Profile</h2>
+            <div class="profile-info">
+                <div class="profile-row">
+                    <span class="label">Admin Name:</span>
+                    <span id="adminName">-</span>
+                </div>
+                <div class="profile-row">
+                    <span class="label">Admin ID:</span>
+                    <span id="adminID">-</span>
+                </div>
+                <div class="profile-row">
+                    <span class="label">Email:</span>
+                    <span id="adminEmail">-</span>
+                </div>
+                <div class="profile-row">
+                    <span class="label">Phone:</span>
+                    <span id="adminPhone">-</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overview Section -->
+        <div class="overview-card">
+            <h2>System Overview</h2>
+            
+            <!-- Statistics Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Faculty</h3>
+                    <p id="totalFaculty">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Subjects</h3>
+                    <p id="totalSubjects">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Branches</h3>
+                    <p id="totalBranches">0</p>
+                </div>
+            </div>
+
+            <!-- Students Table -->
+            <div class="data-section">
+                <h3>All Students</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Roll No</th>
+                            <th>Name</th>
+                            <th>Branch</th>
+                            <th>Semester</th>
+                            <th>CGPA</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentsTableBody">
+                        <!-- Students data will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Faculty Table -->
+            <div class="data-section">
+                <h3>All Faculty</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Faculty ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Designation</th>
+                        </tr>
+                    </thead>
+                    <tbody id="facultyTableBody">
+                        <!-- Faculty data will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 College Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="admin_dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!-- admin.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header>
+    <h1>Admin Login</h1>
+  </header>
+
+  <main>
+    <section class="login-box">
+      <form id="loginForm" onsubmit="return false;">
+        <label for="adminId">Admin ID</label>
+        <input type="text" id="adminId" name="adminId" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+
+        <button type="button" onclick="login()">Login</button>
+      </form>
+
+      <div id="result" style="margin-top:10px;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 College Portal | Admin Login</p>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

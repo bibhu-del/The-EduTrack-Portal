@@ -1,0 +1,221 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #0bef48b9, #021221);
+  color: white;
+  padding: 25px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.navbar h1 {
+  animation: fadeZoom 1s ease-in-out infinite alternate;
+}
+
+@keyframes fadeZoom {
+  from { opacity: 0.7; transform: scale(1); }
+  to { opacity: 1; transform: scale(1.05); }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 90px;
+  height: 60px;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.about-hero {
+  background: url('vitam1.png') center/cover no-repeat;
+  height: 300px;
+  position: relative;
+}
+
+.about-overlay {
+  background: rgba(0, 51, 102, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.about-overlay h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.about-overlay p {
+  font-size: 1rem;
+  max-width: 600px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 10%;
+  background-color: #ffffff;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.contact-info, .contact-form {
+  flex: 1 1 45%;
+  background: #f9fbff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.contact-info:hover,
+.contact-form:hover {
+  transform: translateY(-5px);
+}
+
+.contact-info h2, .contact-form h2 {
+  color: #003366;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  border-left: 4px solid #00509e;
+  padding-left: 10px;
+}
+
+.contact-info p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.contact-info ul {
+  list-style: none;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.contact-info strong {
+  color: #003366;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: #00509e;
+  box-shadow: 0 0 4px rgba(0, 80, 158, 0.3);
+}
+
+form button {
+  background: #00509e;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #003f7f;
+  transform: translateY(-2px);
+}
+
+/* Map Section */
+.map-section {
+  margin-top: 40px;
+  border-top: 3px solid #00509e;
+}
+
+.map-section iframe {
+  width: 100%;
+  border: none;
+  height: 400px;
+  border-radius: 0;
+}
+
+/* Footer */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.95rem;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  
+  .contact-info, .contact-form {
+    flex: 1 1 100%;
+  }
+
+  .about-overlay h2 {
+    font-size: 1.8rem;
+  }
+
+  .logo h1 {
+    font-size: 1.2rem;
+  }
+}
